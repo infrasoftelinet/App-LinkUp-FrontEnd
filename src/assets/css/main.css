@@ -1,0 +1,63 @@
+.swal2-container {
+  z-index: 999999999 !important;
+}
+
+/* .swal2-styled.swal2-confirm {
+  background-color: rgb(var(--color-primary)) !important;
+} */
+
+.swal2-loader {
+  border-color: rgb(var(--color-primary)) transparent rgb(var(--color-primary))
+    transparent;
+}
+
+.swal2-title {
+  line-height: 1.2em;
+}
+
+.powered-footer {
+  background: #ffffff;
+}
+
+.powered-footer label,
+.powered-footer a {
+  color: var(--color-primary) !important;
+}
+
+.powered-footer img {
+  width: 30px;
+  display: inline;
+  margin: 0px -8px;
+}
+
+.body-portal {
+  height: calc(100vh - 30px);
+}
+
+/* .vue3-easy-data-table__main.border-cell .vue3-easy-data-table__body td:last-of-type {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  justify-content: flex-start;
+} */
+
+.table-actions {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 100%;
+  gap: 5px;
+}
+
+.table-action-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2px;
+  white-space: nowrap;
+}
+
+/* Modal */
+.modal .modal-dialog.modal-xxl {
+  width: 90%;
+}

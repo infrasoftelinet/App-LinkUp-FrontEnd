@@ -1,0 +1,16 @@
+<template>
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    stroke-width="2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+    icon-name="wifi"
+    data-lucide="wifi"
+  >
+    <path d="M5 13a10 10 0 0114 0"></path>
+    <path d="M8.5 16.5a5 5 0 017 0"></path>
+    <path d="M2 8.82a15 15 0 0120 0"></path>
+    <line x1="12" y1="20" x2="12.01" y2="20"></line>
+  </svg>
+</template>
